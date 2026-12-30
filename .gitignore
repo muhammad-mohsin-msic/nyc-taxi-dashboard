@@ -1,0 +1,4 @@
+*.csv
+!assets/taxi_zones.csv
+data/*.duckdb
+__pycache__/
