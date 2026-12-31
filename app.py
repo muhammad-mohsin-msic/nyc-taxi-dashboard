@@ -157,6 +157,8 @@ if page == "Overview":
 - About 2.5% of records are flagged for data quality.
 
 Built with DuckDB, Streamlit and Plotly, after a first version in Power BI.
+
+[📖 Read the full project description](https://github.com/muhammad-mohsin-msic/nyc-taxi-dashboard#readme)
 """)
 # ---------- pages ----------
 if page == "Overview":
