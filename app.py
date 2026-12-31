@@ -147,7 +147,17 @@ daily_avg = div(trips, D.date.nunique())
 icon, head, sub = PAGES[page]
 st.markdown(f'<span class="eyebrow">NYC · GREEN TAXI  /  {page.upper()}</span>', unsafe_allow_html=True)
 st.title(head, anchor=False); st.markdown(sub)
+if page == "Overview":
+    with st.expander(":material/info: About this project"):
+        st.markdown("""
+**28.3 million NYC green taxi trips, 2017–2020.**
 
+- Annual trips fell 85% from 2017 to 2020.
+- The decline began before the pandemic: -25% in 2018 and -31% in 2019.
+- About 2.5% of records are flagged for data quality.
+
+Built with DuckDB, Streamlit and Plotly, after a first version in Power BI.
+""")
 # ---------- pages ----------
 if page == "Overview":
     cards([("Total trips", short(trips)), ("Total revenue", money(revenue)), ("Avg per trip", f"${div(revenue, trips):,.2f}"),
