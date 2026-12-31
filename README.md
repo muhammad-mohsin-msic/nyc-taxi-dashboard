@@ -4,6 +4,13 @@
 
 ### 🔗 [Open the live dashboard](https://nyc-taxi-dashboard-6kjoln6x5dsjt5yxmc7gaj.streamlit.app/)
 *If the app is asleep, click the wake-up button and give it a moment.*
+## Streamlit dashboard
+![Overview](Pages%20View/overview.png)
+![Zones and flows](Pages%20View/zones.png)
+
+## Power BI version
+![Power BI overview](Pages%20View/powerbi_overview.png)
+![Power BI zones and flows](Pages%20View/powerbi_zones.png)
 
 ## 📌 The business question
 How did New York City's green taxi business change between 2017 and 2020, where and when is demand concentrated, and how far can the data be trusted?
